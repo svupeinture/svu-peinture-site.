@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVU PEINTURE - Des finitions qui font la différence</title>
+
+<style>
+    body { margin: 0; font-family: Arial, sans-serif; background:#f7f7f7; color:#333; }
+    header { text-align:center; padding:50px 20px; background:#1f1f1f; color:white; }
+    header h1 { margin:0; font-size:32px; }
+    header p { opacity:.8; margin-top:10px; }
+
+    .section { padding:30px 20px; max-width:900px; margin:auto; }
+
+    .services { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+    @media (max-width:600px) {
+        .services { grid-template-columns:1fr; }
+        header h1 { font-size:26px; }
+    }
+
+    .card {
+        background:white; padding:20px; border-radius:10px;
+        box-shadow:0 2px 6px rgba(0,0,0,.1);
+    }
+
+    .rdv-btn {
+        display:inline-block; padding:15px 25px; margin-top:20px;
+        background:#ff9800; color:white; border-radius:8px;
+        font-weight:bold; font-size:18px; text-decoration:none;
+    }
+
+    footer {
+        text-align:center; padding:20px; background:#1f1f1f; color:#ccc; margin-top:30px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SVU PEINTURE</h1>
+    <p>Des finitions qui font la différence</p>
+    <a class="rdv-btn" href="#rdv">Prendre rendez-vous</a>
+</header>
+
+<section class="section">
+    <h2>À propos</h2>
+    <p>
+    SVU PEINTURE réalise vos travaux de peinture intérieure avec soin, propreté et finitions professionnelles.
+    Chaque chantier est traité avec sérieux pour transformer vos espaces et leur redonner une nouvelle vie.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Services proposés</h2>
+    <div class="services">
+        <div class="card"><h3>Peinture murs & plafonds</h3><p>Finitions propres et durables.</p></div>
+        <div class="card"><h3>Préparation des supports</h3><p>Ponçage, enduits, réparations.</p></div>
+        <div class="card"><h3>Conseils couleur</h3><p>Accompagnement dans vos choix.</p></div>
+        <div class="card"><h3>Rafraîchissement complet</h3><p>Transformation rapide et efficace.</p></div>
+    </div>
+</section>
+
+<section id="rdv" class="section">
+    <h2>Prendre rendez-vous</h2>
+    <p>Choisissez un créneau en ligne :</p>
+    <a class="rdv-btn" href="https://calendly.com/svupeinture/30min" target="_blank">Réserver</a>
+</section>
+
+<section class="section">
+    <h2>Contact</h2>
+    <p><strong>Email :</strong> svupeinture@gmail.com</p>
+    <p><strong>Téléphone :</strong> 07-52-05-20-21</p>
+    <p><strong>Zone :</strong> Décines et alentours</p>
+</section>
+
+<footer>
+    © 2025 SVU PEINTURE – Tous droits réservés
+</footer>
+
+</body>
+</html>
